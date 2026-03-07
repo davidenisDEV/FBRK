@@ -22,8 +22,10 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white font-sans relative selection:bg-red-600 selection:text-white">
       {/* 1. Modais e Loaders Iniciais */}
-      <Preloader />
+      
       <WarningModal />
+      <Preloader />
+      
       
       {/* 2. Elementos Flutuantes de UX */}
       <CursorGlow />

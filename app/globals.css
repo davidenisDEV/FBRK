@@ -125,3 +125,34 @@ body {
   );
   background-size: 100% 4px;
 }
+
+/* --- ITEM 9: CURSOR CROSSHAIR --- */
+@media (pointer: fine) {
+  body {
+    cursor: crosshair;
+  }
+  
+  a, button, input, [role="button"] {
+    cursor: cell !important; /* Muda levemente quando está sobre algo clicável */
+  }
+}
+
+/* --- EFEITO DE TEXTO CORROMPIDO (GLITCH) NA HERO --- */
+
+/* Keyframes para Skew e Cor (Simula aberração cromática e falha) */
+@keyframes corrupted-text {
+  0% { transform: skew(0deg); text-shadow: 0.5px 0 0 #dc2626, -0.5px 0 0 #00e6f6; }
+  5% { transform: skew(10deg) translate(2px, 0); text-shadow: 2px 0 0 #dc2626, -2px 0 0 #00e6f6; }
+  10% { transform: skew(0deg); text-shadow: 0.5px 0 0 #dc2626, -0.5px 0 0 #00e6f6; }
+  15% { transform: skew(-5deg) translate(-1px, 1px); text-shadow: -1px 0 0 #dc2626, 1px 0 0 #00e6f6; }
+  20% { transform: skew(0deg); text-shadow: 0.5px 0 0 #dc2626, -0.5px 0 0 #00e6f6; }
+  100% { transform: skew(0deg); text-shadow: 0.5px 0 0 #dc2626, -0.5px 0 0 #00e6f6; }
+}
+
+/* Classe utilitária para aplicar a animação */
+.animate-corrupted-text {
+  /* Animação roda rápida em looping para parecer falha elétrica */
+  animation: corrupted-text 0.4s infinite linear;
+  /* Brutalismo: Remove suavização para parecer mais agressivo */
+  image-rendering: pixelated; 
+}
