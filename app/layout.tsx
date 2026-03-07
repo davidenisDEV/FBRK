@@ -1,32 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google"; // <--- Importamos JetBrains
+import { Inter, JetBrains_Mono } from "next/font/google"; 
 import localFont from "next/font/local"; 
 import "./globals.css";
 import { ThemeProvider } from "./providers";
 import { cn } from "@/lib/utils";
 import { GrainOverlay } from "@/components/ui/GrainOverlay";
 
-// Fonte Padrão (Corpo)
-const inter = Inter({ 
-  subsets: ["latin"], 
-  variable: "--font-sans" 
-});
+// Importando os componentes globais do sistema
+import { Navbar } from "@/components/sections/Navbar";
+import { Footer } from "@/components/sections/Footer";
+import { WhatsAppBtn } from "@/components/floating/WhatsAppBtn";
+import { MobileStickyBar } from "@/components/floating/MobileStickyBar";
 
-// Fonte Máquina de Escrever (Detalhes Técnicos)
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono", // <--- Nova variável
-});
-
-// Fonte Títulos (Brutalista)
-const a2Gothic = localFont({
-  src: "../fonts/A2Gothic-Bold.ttf", 
-  variable: "--font-heading",
-  display: "swap",
-});
+const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
+const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
+const a2Gothic = localFont({ src: "../fonts/A2Gothic-Bold.ttf", variable: "--font-heading", display: "swap" });
 
 export const viewport: Viewport = {
-  themeColor: "#ff0000",
+  themeColor: "#000000", // Alterado para preto para não estourar vermelho no celular
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
@@ -49,12 +40,24 @@ export default function RootLayout({
           "min-h-screen bg-black font-sans antialiased overflow-x-hidden", 
           inter.variable, 
           a2Gothic.variable,
-          jetbrains.variable // <--- Injetamos aqui
+          jetbrains.variable
         )}
       >
         <ThemeProvider attribute="class" defaultTheme="dark" forcedTheme="dark" enableSystem={false}>
           <GrainOverlay />
-          {children}
+          
+          {/* COMPONENTES GLOBAIS (Estes aparecem em TODAS as páginas) */}
+          <Navbar />
+          
+          {/* Conteúdo Dinâmico (As páginas: Hero, Tickets, Location entram aqui) */}
+          <main className="relative z-10">
+            {children}
+          </main>
+
+          <WhatsAppBtn />
+          <MobileStickyBar />
+          <Footer />
+
         </ThemeProvider>
       </body>
     </html>

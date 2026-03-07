@@ -87,8 +87,8 @@ export function Footer() {
           
           {/* Marca e Conceito */}
           <div className="space-y-6">
-            <h2 className="text-3xl font-black text-white tracking-tighter uppercase relative group inline-block">
-              FABRIKA<span className="text-red-600">.</span>
+            <h2 className="text-3xl font-black text-red-600 tracking-tighter uppercase relative group inline-block">
+              FABRIKA<span className="text-white">ROOM</span>
               <div className="absolute -inset-2 bg-red-600/20 blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
             </h2>
             <p className="text-sm text-zinc-500 leading-relaxed font-mono">

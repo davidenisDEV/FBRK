@@ -1,59 +1,65 @@
 export const siteConfig = {
   business: {
-    name: "FABRIKA",
+    name: "FABRIKA ROOM",
     description: "Underground Electronic Culture. Fortaleza/CE.",
     address: "Local Secreto - Revelado no dia do evento",
     email: "contato@fabrika.com",
     whatsapp: "+558586709350", 
   },
   navItems: [
-    { label: "LINE-UP", href: "#lineup" },
-    { label: "LOCAL", href: "#locations" },
-    { label: "INGRESSOS", href: "#tickets" },
-    { label: "MERCH", href: "#merch" },
+    { label: "LINE-UP", href: "/#lineup" }, 
+    { label: "LOCAL", href: "/location" },  
+    { label: "INGRESSOS", href: "/tickets" }, 
+    { label: "MERCH", href: "/#merch" },    
   ],
   artists: [
-    {
-      name: "DABU DAVOUT",
-      genre: "LIVE ELECTRONIC BAND / DEEP TECH",
-      description: "Músico e produtor, residente dos maiores clubes underground. Sua performance mistura vocais ao vivo, guitarras elétricas e sintetizadores analógicos criando uma atmosfera densa e imersiva.",
-      image: "https://images.unsplash.com/photo-1571266028243-37160d7f2e2e?q=80&w=600&auto=format&fit=crop", 
-      status: "REVEALED",
-      special: true,
-      socials: {
-        instagram: "https://instagram.com",
-        spotify: "http://spotify.com"
-      }
-    },
+    // status: "REVEALED" OR "LOCKED" (para artistas que ainda não foram revelados)
+
     {
       name: "EVERON DJ",
       genre: "HARD TECHNO / INDUSTRIAL",
       description: "Batidas retas, BPM elevado e sintetizadores distorcidos. Everon transforma a pista em uma verdadeira máquina de compressão industrial.",
-      image: "https://images.unsplash.com/photo-1621360841013-c76831f18398?q=80&w=600&auto=format&fit=crop",
+      image: "../artists/everon.webp",
       status: "REVEALED",
       special: false,
       socials: {
-        instagram: "https://instagram.com",
+        instagram: "https://www.instagram.com/everonmusic/",
         spotify: "" 
       }
     },
     {
-      name: "HEADLINER #01",
-      genre: "BERLIN SOUND",
-      description: "CLASSIFIED DATA. Acesso restrito até a liberação do lote 2.",
-      image: "",
-      status: "LOCKED",
-      special: false,
-      socials: { instagram: "", spotify: "" }
+      name: "LOLA GARCIA",
+      genre: "LIVE ELECTRONIC BAND / DEEP TECH",
+      description: "Músico e produtor, residente dos maiores clubes underground. Sua performance mistura vocais ao vivo, guitarras elétricas e sintetizadores analógicos criando uma atmosfera densa e imersiva.",
+      image: "../artists/lolagarcia.webp", 
+      status: "REVEALED",
+      special: true,
+      socials: {
+        instagram: "https://www.instagram.com/lolagarrrcia/",
+        spotify: "https://open.spotify.com/intl-pt/artist/4hDykpnFgCQILEmS8PsBqv?si=non2Q3_-QEW0FEq_VTnMTQ"
+      }
     },
     {
-      name: "HEADLINER #02",
+      name: "samillak_",
+      genre: "BERLIN SOUND",
+      description: "CLASSIFIED DATA. Acesso restrito até a liberação do lote 2.",
+      image: "../artists/samila.webp",
+      status: "REVEALED",
+      special: true,
+      socials: { 
+        instagram: "https://www.instagram.com/samillak_/", 
+        spotify: "" }
+    },
+    {
+      name: "RODRIGO LOBÃO",
       genre: "DARK WAVE",
       description: "CLASSIFIED DATA. Acesso restrito até a liberação do lote 2.",
-      image: "",
-      status: "LOCKED",
-      special: false,
-      socials: { instagram: "", spotify: "" }
+      image: "../artists/lobao.webp",
+      status: "REVEALED",
+      special: true,
+      socials: { 
+        instagram: "https://www.instagram.com/rodrigolobbao/",
+        spotify: "https://open.spotify.com/intl-pt/artist/57cspveL8eZtAXZ38sfSQl?si=h6Cet6mbTaqkmUmdu1UfYA" }
     }
   ],
 
@@ -222,23 +228,24 @@ export const siteConfig = {
       question: "Haverá guarda-volumes?",
       answer: "Sim, teremos guarda-volumes pago para mochilas e itens pessoais. A organização não se responsabiliza por itens deixados fora do guarda-volumes."
     }
-  ], footer: {
+  ], 
+  footer: {
     concept: "Ressignificando espaços esquecidos através de som e luz.",
     links: [
-      { label: "Início", href: "#hero" },
-      { label: "Line-up", href: "#lineup" },
-      { label: "Ingressos", href: "#tickets" },
-      { label: "Localização", href: "#locations" },
+      { label: "Início", href: "/" },
+      { label: "Line-up", href: "/#lineup" },
+      { label: "Ingressos", href: "/tickets" },
+      { label: "Localização", href: "/location" },
     ],
     securitySeal: {
       title: "Secure Ticket",
       description: "Plataforma oficial de vendas. Evite cambistas. Apresentação de documento obrigatória."
     },
-    copyright: "© 2026 FABRIKA ENTRETENIMENTO.",
+    copyright: "© 2026 FABRIKA ROOM.",
     developer: "Designed by David Denis"
   },
   hero: {
-    title: "FABRIKA",
+    title: "FABRIKA ROOM",
     // Configure a data alvo do evento (Formato: YYYY-MM-DDTHH:mm:ss)
     targetDate: "2026-10-31T23:59:59", 
     hudInfo: [

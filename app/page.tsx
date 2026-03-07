@@ -37,9 +37,7 @@ export default function Home() {
       <FabrikaFrame>
         <Hero />
         <Lineup />
-        <Location />
         <History />
-        <Tickets />
         <Merch />
         <InstaFeed />  
         <Partners />

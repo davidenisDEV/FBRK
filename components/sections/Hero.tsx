@@ -19,7 +19,7 @@ export function Hero() {
   // --- 1. ABERRAÇÃO CROMÁTICA (VELOCIDADE DO MOUSE) ---
   const mouseVelocityX = useMotionValue(0);
   const rgbSplit = useSpring(mouseVelocityX, { stiffness: 400, damping: 25 });
-  const shadowValue = useTransform(rgbSplit, (v) => `${v}px 0 0 rgba(255, 0, 0, 0.8), ${-v}px 0 0 rgba(83, 18, 18, 0.8)`);
+  const shadowValue = useTransform(rgbSplit, (v) => `${v}px 0 0 rgba(153, 22, 22, 0.8), ${-v}px 0 0 rgba(53, 6, 4, 0.8)`);
   
   const lastMousePos = useRef({ x: 0, time: 0 });
   
@@ -163,7 +163,6 @@ export function Hero() {
           className="text-[15vw] md:text-[12vw] font-black uppercase tracking-[0.1em] leading-none select-none mix-blend-screen font-[family-name:var(--font-heading)]"
           style={{ 
             color: 'transparent',
-            WebkitTextStroke: '2px rgba(255,255,255,0.9)',
             textShadow: shadowValue
           }}
         >
