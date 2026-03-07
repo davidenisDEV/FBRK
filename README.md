@@ -1,54 +1,115 @@
-# 🚀 Master B2B Landing Page Architecture
+# 🏭 FABRIKA | Underground Event Experience
 
-Bem-vindo ao repositório da **Master B2B**, uma arquitetura de front-end projetada não apenas para ser um site bonito, mas uma **máquina de fechamento de negócios**. 
+> **"A ordem dos fatores altera o caos."**
 
-Este projeto foi construído pelo **David Denis** para servir de fundação na criação de Landpages de alta conversão, unindo design de ponta (UI/UX) com gatilhos comerciais avançados.
+Project Banner<img width="1914" height="919" alt="fABRIKABANNER" src="https://github.com/user-attachments/assets/3783b940-2e5f-4e7f-aac1-1b13992ef9fc" />
 
-## 🎯 Por que esta arquitetura converte mais?
 
-Diferente de templates comuns, esta estrutura foi desenhada para conduzir o visitante por um funil lógico: **Atenção -> Autoridade -> Prova -> Ancoragem de Valor -> Agendamento Automático**.
+A **FABRIKA** não é apenas uma landing page; é uma experiência digital imersiva projetada para eventos de música eletrônica, techno e cultura underground.
+
+Desenvolvida para gerar **FOMO (Fear Of Missing Out)** e alta conversão de ingressos, esta aplicação une estética Brutalista, performance extrema e gatilhos de venda inteligentes, fugindo dos templates padrões de mercado.
+
+🔗 **Status:** Ready for Deploy
 
 ---
 
-### 1. Hero Section & Grid Interativo
-O primeiro contato visual dita a percepção de valor. Fundo em malha digital animada e Call-to-Actions (CTAs) claros.
-> ![Hero Section]([🔗<img width="1904" height="896" alt="HeroSection" src="https://github.com/user-attachments/assets/67a7c272-7392-4653-bcd3-d7b2d3f1cd0a" />
- ])
+## 🔥 Destaques & Funcionalidades
 
-### 2. Prova de Autoridade (Stack & Métricas)
-Marquee infinito exibindo a stack de tecnologia (Python, React, Node, etc.) e contadores dinâmicos que disparam gatilhos mentais de segurança.
-> ![Stack e Stats]([🔗 <img width="1888" height="895" alt="Stacks" src="https://github.com/user-attachments/assets/fa27e2a0-e34e-4523-9815-6c40bef8e7f3" />
-])
+Este projeto implementa conceitos avançados de UI/UX para o público jovem:
 
-### 3. Portfólio "Behind the Code" (Cards 3D)
-O melhor dos dois mundos: o cliente de negócios vê o impacto (vendas, velocidade), enquanto o recrutador ou líder técnico pode "girar" o cartão em 3D para analisar a estrutura do código-fonte real do projeto.
-[Portfólio 3D]🔗 <img width="1908" height="907" alt="Pottifolio" src="https://github.com/user-attachments/assets/df42cf86-fbbd-4d5a-9925-f13c3dff45fc" />
+### 🧠 Experiência Imersiva (UX)
+- **Terminal Preloader:** Carregamento inicial estilo "System Boot/Hacker".
+- **Navegação "4 Corners":** Menu fixo nos quatro cantos da tela, eliminando a navbar tradicional.
+- **Audio Player Persistente:** Player minimalista com equalizador animado tocando o set do evento (começa mutado por regras de browser).
+- **Estética Brutalista:** Zero border-radius, texturas de malha (mesh), ruído (noise texture) e tipografia glitch.
+- **Secret Area:** Um terminal de login escondido (`CMD + FBRK`) que libera descontos para usuários que descobrem a senha.
+- **Modal de Segurança:** Aviso de epilepsia/fotossensibilidade para proteger o usuário.
 
-
-### 4. Ancoragem: Simulador Dinâmico de Investimento
-Uma calculadora em tempo real que filtra curiosos, educa o cliente sobre os escopos do projeto e utiliza a tática de "preço ancorado" (valor riscado com desconto de primeira parceria) para gerar senso de urgência.
-> ![Calculadora de Preços]([🔗<img width="1908" height="904" alt="Calculadora" src="https://github.com/user-attachments/assets/28d20475-2883-4e88-a394-6022b8756774" />
- ])
-
-### 5. O Fechamento: Formulário Conversacional + Supabase + Calendly
-Fim do formulário chato. Um *wizard* interativo capta o lead (salvando automaticamente em um banco de dados PostgreSQL/Supabase com validação LGPD) e, ao finalizar, já embute o **Calendly** na tela para agendamento direto de reuniões. Zero fricção.
-> ![Funil Final]([🔗 <img width="1905" height="898" alt="FunilFinal" src="https://github.com/user-attachments/assets/14c83d01-54e4-46f5-9158-ea1d91d12703" />
-])
+### 💰 Foco em Vendas (Conversion)
+- **Sticky Buy Button:** Barra de compra fixa no mobile que persegue o usuário durante o scroll.
+- **Contagem Regressiva:** Hero section com timer para abertura de lotes ou início do evento.
+- **Integração de Localização:** Botões diretos para abrir **Uber** e **Waze** já com o destino configurado.
+- **Add to Calendar:** Funcionalidade para salvar o evento na agenda do Google/Apple.
+- **Line-up Assimétrico:** Layout de grade quebrada com efeito de "Bloqueio" para atrações não reveladas.
 
 ---
 
 ## 🛠️ Stack Tecnológica
 
-* **Framework:** Next.js 14 (App Router)
-* **Linguagem:** TypeScript
-* **Estilização:** Tailwind CSS
-* **Animações:** Framer Motion
-* **Validação de Formulários:** React Hook Form + Zod
-* **Banco de Dados / CRM:** Supabase (PostgreSQL)
-* **Integrações:** Calendly (Agendamentos)
+Construído com as tecnologias mais modernas do ecossistema React para garantir SEO e Performance (Lighthouse 100).
 
-## 🤝 Vamos escalar o seu negócio?
+- **Core:** [Next.js 14](https://nextjs.org/) (App Router & Server Components)
+- **Estilização:** [Tailwind CSS](https://tailwindcss.com/) (com plugins de animação customizados)
+- **Animações:** [Framer Motion](https://www.framer.com/motion/) (Scroll animations, Glitch, Transitions)
+- **Ícones:** [Lucide React](https://lucide.dev/)
+- **Fontes:** A2 Gothic (Local) & JetBrains Mono (Google Fonts)
 
-A arquitetura já está pronta, testada e otimizada para o Google (SEO/Lighthouse 100). O próximo passo é customizarmos a regra de negócio para a sua realidade.
+---
 
-📩 **Buscando um consultor ou desenvolvedor Full-Stack focado em resultados reais?** [Acesse o Portfólio Ao Vivo e agende nosso primeiro alinhamento técnico]([🔗 https://master-wbcr.vercel.app/]).
+## 🚀 Como Rodar o Projeto
+
+### Pré-requisitos
+- Node.js 18+ instalado.
+
+### Instalação
+
+```bash
+# 1. Clone o repositório
+git clone [https://github.com/seu-usuario/fabrika-event.git](https://github.com/seu-usuario/fabrika-event.git)
+
+# 2. Entre na pasta
+cd fabrika-event
+
+# 3. Instale as dependências
+npm install
+
+# 4. Rode o servidor de desenvolvimento
+npm run dev
+
+# 5. Abra http://localhost:3000 no seu navegador.
+```
+
+```markdown
+## 📂 Estrutura de Pastas
+
+```text
+FBRK/
+├── public/              # Assets estáticos
+│   ├── audio/           # Sets e trilhas sonoras (.mp3)
+│   ├── partners/        # Logos dos patrocinadores (.png)
+│   └── fonts/           # Fontes locais customizadas
+├── src/
+│   ├── app/             # Rotas e Layout Global
+│   ├── components/
+│   │   ├── sections/    # Blocos principais (Hero, Lineup, Tickets...)
+│   │   ├── ui/          # Componentes menores (Botões, Modais, AudioPlayer...)
+│   │   ├── layout/      # Estruturas de grid e navegação (FabrikaFrame)
+│   │   └── floating/    # Elementos fixos (Cursor, WhatsApp, StickyBar)
+│   └── config/          # Configurações globais do site
+```
+
+```markdown
+## 🎨 Versatilidade & Customização
+
+O projeto foi arquitetado para ser facilmente adaptável:
+
+1.  **Patrocinadores:** Basta adicionar imagens PNG na pasta `/public/partners` e atualizar o array no componente `Partners.tsx`. O carrossel infinito se ajusta automaticamente.
+2.  **Identidade:** Mude a cor primária (`--primary`) no CSS e todo o site muda de Vermelho para Verde/Roxo/Azul mantendo os efeitos de glitch.
+3.  **Localização:** O componente `Location.tsx` aceita iframes do Google Maps e links profundos (Deep Links) para apps de transporte.
+
+---
+
+## 📱 Mobile First
+
+Todo o layout foi desenhado pensando primeiramente na experiência móvel, onde 90% do público-alvo acessa para comprar ingressos.
+
+- Botões maiores (Touch Targets).
+- Layouts de grade que se transformam em lista.
+- Performance otimizada.
+
+---
+
+Designed & Developed by **David Denis**.
+``` 
+
+
