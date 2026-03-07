@@ -2,7 +2,8 @@
 
 > **"A ordem dos fatores altera o caos."**
 
-<img width="1914" height="919" alt="FABRIKA BANNER" src="https://github.com/user-attachments/assets/3783b940-2e5f-4e7f-aac1-1b13992ef9fc" />
+<img width="1903" height="910" alt="fabrika2" src="https://github.com/user-attachments/assets/6495018c-d201-44f3-a85c-129edb2dba70" />
+
 
 A **FABRIKAROOM** não é apenas uma landing page corporativa; é uma **plataforma digital imersiva** projetada para eventos de música eletrônica, techno e cultura underground.
 
